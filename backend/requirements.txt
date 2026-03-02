@@ -1,0 +1,17 @@
+# Core framework
+Flask>=3.0.0
+
+# CORS support
+Flask-Cors>=4.0.0
+
+# JWT authentication
+PyJWT>=2.7.0
+
+# MySQL driver (uses sqlite3 stdlib as fallback for tests)
+mysql-connector-python>=8.3.0
+
+# Environment variable loading
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
